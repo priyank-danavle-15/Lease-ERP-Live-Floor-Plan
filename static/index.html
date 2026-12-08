@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lease ERP · Live Floor Plan POC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Lease ERP <span>Live Floor Plan · POC</span></div>
+  <div id="live" class="live off"><i></i><span>connecting…</span></div>
+</header>
+
+<div class="layout">
+  <aside class="left">
+    <section>
+      <label>Floor</label>
+      <select id="floor"></select>
+    </section>
+
+    <section>
+      <label>View</label>
+      <div class="seg" id="viewseg">
+        <button data-v="overlay" class="on" title="Option A: the architect's PDF with live colours on top">Uploaded plan</button>
+        <button data-v="generated" title="Option C: schematic generated from unit data only">Generated</button>
+      </div>
+      <div id="genopts" hidden>
+        <label>Generated layout</label>
+        <select id="layout">
+          <option value="corridor">Corridor (units either side of a hallway)</option>
+          <option value="grid">Grid (equal tiles)</option>
+        </select>
+      </div>
+    </section>
+
+    <section>
+      <label>Date simulator <small>(see the plan on a future date)</small></label>
+      <input type="date" id="asof">
+      <input type="range" id="asofslider" min="-30" max="730" value="0">
+      <button class="link" id="today">Back to today</button>
+    </section>
+
+    <section id="summary"></section>
+
+    <section>
+      <label>Legend</label>
+      <div class="legend">
+        <div><b class="sw occ"></b>Occupied</div>
+        <div><b class="sw vac"></b>Vacant</div>
+        <div><b class="sw tbl"></b>Signed, starts later</div>
+        <div><b class="sw exp90"></b>Lease ends ≤ 90 days</div>
+        <div><b class="sw exp180"></b>Lease ends ≤ 180 days</div>
+      </div>
+    </section>
+
+    <section>
+      <label class="check"><input type="checkbox" id="mapmode"> Map units by hand <small>(fallback when auto-detect misses)</small></label>
+      <div id="mapper" hidden></div>
+    </section>
+  </aside>
+
+  <main id="stage">
+    <svg id="svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="tip" hidden></div>
+    <div class="hint" id="hint">scroll = zoom · drag = pan · click a unit</div>
+  </main>
+
+  <aside class="right" id="detail"></aside>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

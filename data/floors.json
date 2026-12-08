@@ -1,0 +1,2976 @@
+{
+ "source": "sample_plans.pdf",
+ "floors": [
+  {
+   "id": "fground",
+   "name": "Ground Floor",
+   "order": 0,
+   "page": 2,
+   "image": "/plans/fground.png",
+   "width": 1101,
+   "height": 2056,
+   "units": [
+    {
+     "key": "fground-showroom-07",
+     "kind": "Showroom",
+     "number": "Showroom 07",
+     "carpet_area": 3760,
+     "dims": "100'-9\" x 37'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.04535,
+      "w": 0.83059,
+      "h": 0.16558
+     }
+    },
+    {
+     "key": "fground-showroom-01",
+     "kind": "Showroom",
+     "number": "Showroom 01",
+     "carpet_area": 2484,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.84602,
+      "w": 0.83059,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "fground-showroom-02",
+     "kind": "Showroom",
+     "number": "Showroom 02",
+     "carpet_area": 2484,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.73583,
+      "w": 0.83059,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "fground-showroom-03",
+     "kind": "Showroom",
+     "number": "Showroom 03",
+     "carpet_area": 2484,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.62564,
+      "w": 0.83059,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "fground-showroom-04",
+     "kind": "Showroom",
+     "number": "Showroom 04",
+     "carpet_area": 2740,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.47406,
+      "w": 0.83059,
+      "h": 0.15003
+     }
+    },
+    {
+     "key": "fground-showroom-06",
+     "kind": "Showroom",
+     "number": "Showroom 06",
+     "carpet_area": 2484,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.21248,
+      "w": 0.83059,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "fground-showroom-05",
+     "kind": "Showroom",
+     "number": "Showroom 05",
+     "carpet_area": 2740,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.32267,
+      "w": 0.83059,
+      "h": 0.15003
+     }
+    }
+   ]
+  },
+  {
+   "id": "ffirst-second",
+   "name": "First & Second Floor",
+   "order": 1,
+   "page": 3,
+   "image": "/plans/ffirst-second.png",
+   "width": 1101,
+   "height": 2056,
+   "units": [
+    {
+     "key": "ffirst-second-showroom-01",
+     "kind": "Showroom",
+     "number": "Showroom 01",
+     "carpet_area": 2478,
+     "dims": "100'-9\" x 24'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.84446,
+      "w": 0.83059,
+      "h": 0.11019
+     }
+    },
+    {
+     "key": "ffirst-second-showroom-06",
+     "kind": "Showroom",
+     "number": "Showroom 06",
+     "carpet_area": null,
+     "dims": null,
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15223,
+      "y": 0.21248,
+      "w": 0.76307,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "ffirst-second-showroom-05",
+     "kind": "Showroom",
+     "number": "Showroom 05",
+     "carpet_area": null,
+     "dims": null,
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15223,
+      "y": 0.32267,
+      "w": 0.76307,
+      "h": 0.15003
+     }
+    },
+    {
+     "key": "ffirst-second-showroom-07",
+     "kind": "Showroom",
+     "number": "Showroom 07",
+     "carpet_area": 3762,
+     "dims": "100'-9\" x 37'-6\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.0847,
+      "y": 0.04535,
+      "w": 0.83059,
+      "h": 0.16713
+     }
+    },
+    {
+     "key": "ffirst-second-showroom-02",
+     "kind": "Showroom",
+     "number": "Showroom 02",
+     "carpet_area": null,
+     "dims": null,
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15223,
+      "y": 0.73583,
+      "w": 0.76307,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "ffirst-second-showroom-03",
+     "kind": "Showroom",
+     "number": "Showroom 03",
+     "carpet_area": null,
+     "dims": null,
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15223,
+      "y": 0.62564,
+      "w": 0.76307,
+      "h": 0.10864
+     }
+    },
+    {
+     "key": "ffirst-second-showroom-04",
+     "kind": "Showroom",
+     "number": "Showroom 04",
+     "carpet_area": null,
+     "dims": null,
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15223,
+      "y": 0.47406,
+      "w": 0.76307,
+      "h": 0.15022
+     }
+    }
+   ]
+  },
+  {
+   "id": "fthird",
+   "name": "Third Floor",
+   "order": 3,
+   "page": 4,
+   "image": "/plans/fthird.png",
+   "width": 1101,
+   "height": 1972,
+   "units": [
+    {
+     "key": "fthird-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.88118,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.81493,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.74891,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.68266,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.61664,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.55039,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.38523,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.31897,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.25295,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.1867,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.12068,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.05443,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.12068,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.05443,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-15",
+     "kind": "Office",
+     "number": "Office 15",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.1867,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-16",
+     "kind": "Office",
+     "number": "Office 16",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.25295,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-17",
+     "kind": "Office",
+     "number": "Office 17",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.31897,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-18",
+     "kind": "Office",
+     "number": "Office 18",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.38523,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-19",
+     "kind": "Office",
+     "number": "Office 19",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.55039,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-20",
+     "kind": "Office",
+     "number": "Office 20",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.61664,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-21",
+     "kind": "Office",
+     "number": "Office 21",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.68266,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-22",
+     "kind": "Office",
+     "number": "Office 22",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.74891,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-23",
+     "kind": "Office",
+     "number": "Office 23",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.81493,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fthird-office-24",
+     "kind": "Office",
+     "number": "Office 24",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.88118,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    }
+   ]
+  },
+  {
+   "id": "ffourth",
+   "name": "Fourth Floor",
+   "order": 4,
+   "page": 5,
+   "image": "/plans/ffourth.png",
+   "width": 1101,
+   "height": 1972,
+   "units": [
+    {
+     "key": "ffourth-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.88118,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.81493,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.74891,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.68266,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.61664,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.55039,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.05443,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.12068,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.1867,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.25295,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.31897,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.38523,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.05443,
+      "w": 0.24,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-15",
+     "kind": "Office",
+     "number": "Office 15",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.1867,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.12068,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-16",
+     "kind": "Office",
+     "number": "Office 16",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.25295,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-17",
+     "kind": "Office",
+     "number": "Office 17",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.31897,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-18",
+     "kind": "Office",
+     "number": "Office 18",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.38523,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-24",
+     "kind": "Office",
+     "number": "Office 24",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.88118,
+      "w": 0.24,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-22",
+     "kind": "Office",
+     "number": "Office 22",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.74891,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-23",
+     "kind": "Office",
+     "number": "Office 23",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.81493,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-21",
+     "kind": "Office",
+     "number": "Office 21",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.68266,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-20",
+     "kind": "Office",
+     "number": "Office 20",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.61664,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffourth-office-19",
+     "kind": "Office",
+     "number": "Office 19",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.55039,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    }
+   ]
+  },
+  {
+   "id": "ffifth",
+   "name": "Fifth Floor",
+   "order": 5,
+   "page": 6,
+   "image": "/plans/ffifth.png",
+   "width": 1101,
+   "height": 1972,
+   "units": [
+    {
+     "key": "ffifth-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.24265,
+      "y": 0.88118,
+      "w": 0.26425,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.74891,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-24",
+     "kind": "Office",
+     "number": "Office 24",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.88118,
+      "w": 0.2007,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-22",
+     "kind": "Office",
+     "number": "Office 22",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.74891,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.81493,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-23",
+     "kind": "Office",
+     "number": "Office 23",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.81493,
+      "w": 0.24,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.68266,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.61664,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.55039,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-21",
+     "kind": "Office",
+     "number": "Office 21",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.68266,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-20",
+     "kind": "Office",
+     "number": "Office 20",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.61664,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-19",
+     "kind": "Office",
+     "number": "Office 19",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.55039,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.24265,
+      "y": 0.05443,
+      "w": 0.26425,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.1867,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.12068,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.25295,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.31897,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.38523,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.05443,
+      "w": 0.2007,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-15",
+     "kind": "Office",
+     "number": "Office 15",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.1867,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.12068,
+      "w": 0.24,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-16",
+     "kind": "Office",
+     "number": "Office 16",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.25295,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-17",
+     "kind": "Office",
+     "number": "Office 17",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.31897,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "ffifth-office-18",
+     "kind": "Office",
+     "number": "Office 18",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.38523,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    }
+   ]
+  },
+  {
+   "id": "fsixth",
+   "name": "Sixth Floor",
+   "order": 6,
+   "page": 7,
+   "image": "/plans/fsixth.png",
+   "width": 1101,
+   "height": 1972,
+   "units": [
+    {
+     "key": "fsixth-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.24265,
+      "y": 0.81493,
+      "w": 0.26425,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.68266,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.74891,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.29115,
+      "y": 0.88118,
+      "w": 0.21575,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.61664,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.55039,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.24265,
+      "y": 0.12068,
+      "w": 0.26425,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.25295,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.1867,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.29115,
+      "y": 0.05443,
+      "w": 0.21575,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.31897,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.38523,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-23",
+     "kind": "Office",
+     "number": "Office 23",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.81493,
+      "w": 0.2007,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-21",
+     "kind": "Office",
+     "number": "Office 21",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.68266,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-22",
+     "kind": "Office",
+     "number": "Office 22",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.74891,
+      "w": 0.24,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-20",
+     "kind": "Office",
+     "number": "Office 20",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.61664,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-19",
+     "kind": "Office",
+     "number": "Office 19",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.55039,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-24",
+     "kind": "Office",
+     "number": "Office 24",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.88118,
+      "w": 0.16181,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.12068,
+      "w": 0.2007,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-16",
+     "kind": "Office",
+     "number": "Office 16",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.25295,
+      "w": 0.27889,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-15",
+     "kind": "Office",
+     "number": "Office 15",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.1867,
+      "w": 0.24,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-17",
+     "kind": "Office",
+     "number": "Office 17",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.31897,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-18",
+     "kind": "Office",
+     "number": "Office 18",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.38523,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fsixth-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.05443,
+      "w": 0.16181,
+      "h": 0.06439
+     }
+    }
+   ]
+  },
+  {
+   "id": "fseventh",
+   "name": "Seventh Floor",
+   "order": 7,
+   "page": 8,
+   "image": "/plans/fseventh.png",
+   "width": 1101,
+   "height": 1972,
+   "units": [
+    {
+     "key": "fseventh-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.24265,
+      "y": 0.74891,
+      "w": 0.26425,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.29115,
+      "y": 0.81493,
+      "w": 0.21575,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.68266,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.61664,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.55039,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.29115,
+      "y": 0.88118,
+      "w": 0.21575,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.24265,
+      "y": 0.1867,
+      "w": 0.26425,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.29115,
+      "y": 0.12068,
+      "w": 0.21575,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.19415,
+      "y": 0.25295,
+      "w": 0.31275,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14606,
+      "y": 0.31897,
+      "w": 0.36084,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 517,
+     "dims": "42'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.09756,
+      "y": 0.38523,
+      "w": 0.40934,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.29115,
+      "y": 0.05443,
+      "w": 0.21575,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-17",
+     "kind": "Office",
+     "number": "Office 17",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.31897,
+      "w": 0.27888,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-16",
+     "kind": "Office",
+     "number": "Office 16",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.25295,
+      "w": 0.23958,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.05443,
+      "w": 0.16181,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-15",
+     "kind": "Office",
+     "number": "Office 15",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.1867,
+      "w": 0.2007,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.12068,
+      "w": 0.16181,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-18",
+     "kind": "Office",
+     "number": "Office 18",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.38523,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-20",
+     "kind": "Office",
+     "number": "Office 20",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.61664,
+      "w": 0.27888,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-21",
+     "kind": "Office",
+     "number": "Office 21",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.68266,
+      "w": 0.23958,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-24",
+     "kind": "Office",
+     "number": "Office 24",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.88118,
+      "w": 0.16181,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-22",
+     "kind": "Office",
+     "number": "Office 22",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.74891,
+      "w": 0.2007,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-23",
+     "kind": "Office",
+     "number": "Office 23",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.81493,
+      "w": 0.16181,
+      "h": 0.06439
+     }
+    },
+    {
+     "key": "fseventh-office-19",
+     "kind": "Office",
+     "number": "Office 19",
+     "carpet_area": 402,
+     "dims": "33'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58467,
+      "y": 0.55039,
+      "w": 0.31777,
+      "h": 0.06439
+     }
+    }
+   ]
+  },
+  {
+   "id": "feighth",
+   "name": "Eighth Floor",
+   "order": 8,
+   "page": 9,
+   "image": "/plans/feighth.png",
+   "width": 1101,
+   "height": 1875,
+   "units": [
+    {
+     "key": "feighth-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.26588,
+      "y": 0.86303,
+      "w": 0.23641,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.26588,
+      "y": 0.78693,
+      "w": 0.23641,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.21274,
+      "y": 0.71056,
+      "w": 0.28955,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15959,
+      "y": 0.63446,
+      "w": 0.3427,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.1069,
+      "y": 0.55809,
+      "w": 0.39539,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.26588,
+      "y": 0.06275,
+      "w": 0.23641,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.26588,
+      "y": 0.13885,
+      "w": 0.23641,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.21274,
+      "y": 0.21522,
+      "w": 0.28955,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15959,
+      "y": 0.29132,
+      "w": 0.3427,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 457,
+     "dims": "37'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.1069,
+      "y": 0.36769,
+      "w": 0.39539,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-17",
+     "kind": "Office",
+     "number": "Office 17",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.63446,
+      "w": 0.26252,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-20",
+     "kind": "Office",
+     "number": "Office 20",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.86303,
+      "w": 0.17731,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-18",
+     "kind": "Office",
+     "number": "Office 18",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.71056,
+      "w": 0.21991,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-19",
+     "kind": "Office",
+     "number": "Office 19",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.78693,
+      "w": 0.17731,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-16",
+     "kind": "Office",
+     "number": "Office 16",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.55809,
+      "w": 0.30559,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.29132,
+      "w": 0.26252,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.06275,
+      "w": 0.17731,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": null,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.21522,
+      "w": 0.21991,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.13885,
+      "w": 0.17731,
+      "h": 0.07422
+     }
+    },
+    {
+     "key": "feighth-office-15",
+     "kind": "Office",
+     "number": "Office 15",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.58751,
+      "y": 0.36769,
+      "w": 0.30559,
+      "h": 0.07422
+     }
+    }
+   ]
+  },
+  {
+   "id": "fninth",
+   "name": "Ninth Floor",
+   "order": 9,
+   "page": 10,
+   "image": "/plans/fninth.png",
+   "width": 1101,
+   "height": 1678,
+   "units": [
+    {
+     "key": "fninth-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22505,
+      "y": 0.83844,
+      "w": 0.24956,
+      "h": 0.08755
+     }
+    },
+    {
+     "key": "fninth-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22505,
+      "y": 0.74836,
+      "w": 0.24956,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.16895,
+      "y": 0.6586,
+      "w": 0.30566,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.11285,
+      "y": 0.56851,
+      "w": 0.36176,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 395,
+     "dims": "32'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.11285,
+      "y": 0.34394,
+      "w": 0.36176,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.16895,
+      "y": 0.25386,
+      "w": 0.30566,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22505,
+      "y": 0.16409,
+      "w": 0.24956,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22505,
+      "y": 0.07401,
+      "w": 0.24956,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.07401,
+      "w": 0.18717,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.16409,
+      "w": 0.18717,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-09-2",
+     "kind": "Office",
+     "number": "Office 09 (2)",
+     "carpet_area": 252,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": true,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.25386,
+      "w": 0.23215,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-10-2",
+     "kind": "Office",
+     "number": "Office 10 (2)",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": true,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.34394,
+      "w": 0.27712,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": 352,
+     "dims": "29'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.56851,
+      "w": 0.32259,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-12a",
+     "kind": "Office",
+     "number": "Office 12a",
+     "carpet_area": 302,
+     "dims": "25'-0\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.6586,
+      "w": 0.27712,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-12b",
+     "kind": "Office",
+     "number": "Office 12b",
+     "carpet_area": 252,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.74836,
+      "w": 0.23215,
+      "h": 0.08754
+     }
+    },
+    {
+     "key": "fninth-office-14",
+     "kind": "Office",
+     "number": "Office 14",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.56457,
+      "y": 0.83844,
+      "w": 0.18717,
+      "h": 0.08755
+     }
+    }
+   ]
+  },
+  {
+   "id": "ftenth",
+   "name": "Tenth Floor",
+   "order": 10,
+   "page": 11,
+   "image": "/plans/ftenth.png",
+   "width": 1091,
+   "height": 1552,
+   "units": [
+    {
+     "key": "ftenth-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22092,
+      "y": 0.80294,
+      "w": 0.28404,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22092,
+      "y": 0.69345,
+      "w": 0.28404,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.12844,
+      "y": 0.56345,
+      "w": 0.37651,
+      "h": 0.09092
+     }
+    },
+    {
+     "key": "ftenth-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 333,
+     "dims": "27'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.15706,
+      "y": 0.30965,
+      "w": 0.34789,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22092,
+      "y": 0.19977,
+      "w": 0.28404,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.22092,
+      "y": 0.09028,
+      "w": 0.28404,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.60734,
+      "y": 0.09028,
+      "w": 0.21303,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.60734,
+      "y": 0.19977,
+      "w": 0.21303,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-09",
+     "kind": "Office",
+     "number": "Office 09",
+     "carpet_area": 252,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.60734,
+      "y": 0.30965,
+      "w": 0.26422,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-10",
+     "kind": "Office",
+     "number": "Office 10",
+     "carpet_area": 252,
+     "dims": "20'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.60734,
+      "y": 0.58357,
+      "w": 0.26422,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-11",
+     "kind": "Office",
+     "number": "Office 11",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.60734,
+      "y": 0.69345,
+      "w": 0.21303,
+      "h": 0.10678
+     }
+    },
+    {
+     "key": "ftenth-office-12",
+     "kind": "Office",
+     "number": "Office 12",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.60734,
+      "y": 0.80294,
+      "w": 0.21303,
+      "h": 0.10678
+     }
+    }
+   ]
+  },
+  {
+   "id": "feleventh",
+   "name": "Eleventh Floor",
+   "order": 11,
+   "page": 12,
+   "image": "/plans/feleventh.png",
+   "width": 935,
+   "height": 1212,
+   "units": [
+    {
+     "key": "feleventh-office-01",
+     "kind": "Office",
+     "number": "Office 01",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14989,
+      "y": 0.74769,
+      "w": 0.33148,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-02",
+     "kind": "Office",
+     "number": "Office 02",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14989,
+      "y": 0.607,
+      "w": 0.33148,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-03",
+     "kind": "Office",
+     "number": "Office 03",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14989,
+      "y": 0.25627,
+      "w": 0.33148,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-04",
+     "kind": "Office",
+     "number": "Office 04",
+     "carpet_area": 272,
+     "dims": "22'-6\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.14989,
+      "y": 0.11559,
+      "w": 0.33148,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-05",
+     "kind": "Office",
+     "number": "Office 05",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.6015,
+      "y": 0.11559,
+      "w": 0.24861,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-06",
+     "kind": "Office",
+     "number": "Office 06",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.6015,
+      "y": 0.25627,
+      "w": 0.24861,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-07",
+     "kind": "Office",
+     "number": "Office 07",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.6015,
+      "y": 0.607,
+      "w": 0.24861,
+      "h": 0.13672
+     }
+    },
+    {
+     "key": "feleventh-office-08",
+     "kind": "Office",
+     "number": "Office 08",
+     "carpet_area": null,
+     "dims": "16'-9\" x 12'-3\"",
+     "duplicate_label": false,
+     "geometry": {
+      "type": "rect",
+      "x": 0.6015,
+      "y": 0.74769,
+      "w": 0.24861,
+      "h": 0.13672
+     }
+    }
+   ]
+  }
+ ]
+}
